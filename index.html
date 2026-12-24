@@ -654,3 +654,16 @@ async function connect() {
     connectButton.disabled = false;
   }
 }
+// CONNECT BUTTON
+document.getElementById("connectButton")
+  .addEventListener("click", connect);
+
+accessInput.addEventListener("keydown", event => {
+  if (event.key === "Enter") {
+    connect();
+  }
+});
+
+</script>
+</body>
+</html>
